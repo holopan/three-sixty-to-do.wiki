@@ -7,14 +7,7 @@
 
 ## Method
   - GET
-
-## Headers
-  - 
-
-## Parameters
-  - 
  
-
 ## Response 
 ```json
 {
